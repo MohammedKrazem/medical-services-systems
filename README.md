@@ -1,2 +1,10 @@
-# medical-services-systems
-Medical Services System (MSS) - Software/Web Engineering Project.  
+CREATE DATABASE IF NOT EXISTS medical_services_db;
+USE medical_services_db;
+​CREATE TABLE IF NOT EXISTS patients (
+patient_id VARCHAR(20) PRIMARY KEY,
+full_name VARCHAR(100) NOT NULL,
+email VARCHAR(120) UNIQUE NOT NULL,
+phone VARCHAR(25) NOT NULL,
+password_hash VARCHAR(255) NOT NULL,
+created_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP
+);  
